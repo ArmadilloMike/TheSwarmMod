@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "minecraft:block/chorus_plant",
+    "bottom": "minecraft:block/chorus_plant",
+    "top": "minecraft:block/chorus_plant",
+    "side": "minecraft:block/chorus_plant"
+  },
+  "render_type": "solid"
+}

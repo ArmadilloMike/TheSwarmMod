@@ -1,0 +1,81 @@
+{
+  "mod_elements": [
+    {
+      "name": "Creep",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "creep",
+      "metadata": {
+        "files": [
+          "src/main/java/dev/armadillomike/the_swarn_mod/block/CreepBlock.java",
+          "src/main/resources/data/the_swarm_mod/loot_table/blocks/creep.json",
+          "src/main/resources/assets/the_swarm_mod/models/item/creep.json",
+          "src/main/resources/assets/the_swarm_mod/models/block/creep.json",
+          "src/main/resources/assets/the_swarm_mod/blockstates/creep.json"
+        ]
+      }
+    },
+    {
+      "name": "CreepTumor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "creep_tumor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/the_swarm_mod/models/block/creep_tumor_top.json",
+          "src/main/resources/assets/the_swarm_mod/models/item/creep_tumor.json",
+          "src/main/java/dev/armadillomike/the_swarn_mod/block/CreepTumorBlock.java",
+          "src/main/resources/data/the_swarm_mod/loot_table/blocks/creep_tumor.json",
+          "src/main/resources/assets/the_swarm_mod/models/block/creep_tumor_full.json",
+          "src/main/resources/assets/the_swarm_mod/models/block/creep_tumor.json",
+          "src/main/resources/assets/the_swarm_mod/blockstates/creep_tumor.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:slabs": [
+      "~CUSTOM:CreepTumor"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "block.the_swarm_mod.creep": "Creep",
+      "block.the_swarm_mod.creep_tumor": "Creep Tumor"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/dev/armadillomike/the_swarn_mod/init/TheSwarmModModBlocks.java",
+      "src/main/java/dev/armadillomike/the_swarn_mod/init/TheSwarmModModItems.java",
+      "src/main/java/dev/armadillomike/the_swarn_mod/TheSwarmModMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "the_swarm_mod",
+    "modName": "The Swarm Mod",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "dev.armadillomike.the_swarn_mod"
+  },
+  "mcreatorVersion": 202500345720
+}

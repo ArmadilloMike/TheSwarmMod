@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "the_swarm_mod:block/creep_tumor"
+    },
+    "type=top": {
+      "model": "the_swarm_mod:block/creep_tumor_top"
+    },
+    "type=double": {
+      "model": "the_swarm_mod:block/creep_tumor_full"
+    }
+  }
+}
