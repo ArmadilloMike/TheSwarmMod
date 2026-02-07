@@ -33,6 +33,36 @@
           "src/main/resources/assets/the_swarm_mod/blockstates/creep_tumor.json"
         ]
       }
+    },
+    {
+      "name": "CreepTumorLogic",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "creep_tumor_logic",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/dev/armadillomike/the_swarn_mod/procedures/CreepTumorLogicProcedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -66,15 +96,17 @@
     "modid": "the_swarm_mod",
     "modName": "The Swarm Mod",
     "version": "1.0.0",
-    "author": "MCreator",
-    "websiteURL": "https://mcreator.net",
-    "license": "Not specified",
+    "author": "ArmadilloMike",
+    "websiteURL": "https://armadillomike.dev",
+    "license": "All Rights Reserved",
     "serverSideOnly": false,
+    "updateURL": "https://api.modrinth.com/updates/the-swarm-mod/forge_updates.json",
     "requiredMods": [],
     "dependencies": [],
     "dependants": [],
     "mcreatorDependencies": [],
     "currentGenerator": "neoforge-1.21.1",
+    "credits": "Based off the Zerg race from StarCraft II",
     "modElementsPackage": "dev.armadillomike.the_swarn_mod"
   },
   "mcreatorVersion": 202500345720

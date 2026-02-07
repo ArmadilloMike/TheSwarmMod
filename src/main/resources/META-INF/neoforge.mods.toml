@@ -1,14 +1,15 @@
 modLoader="javafml"
 loaderVersion="[4,)"
-license="Not specified"
+license="All Rights Reserved"
 
 [[mods]]
 modId="the_swarm_mod"
 version="1.0.0"
 displayName="The Swarm Mod"
-displayURL="https://mcreator.net"
-credits="Created using mod maker MCreator - https://mcreator.net/about"
-authors="MCreator"
+updateJSONURL="https://api.modrinth.com/updates/the-swarm-mod/forge_updates.json"
+displayURL="https://armadillomike.dev"
+credits="Based off the Zerg race from StarCraft II"
+authors="ArmadilloMike"
 
 # Start of user code block mod configuration
 # End of user code block mod configuration

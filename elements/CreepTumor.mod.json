@@ -66,7 +66,7 @@
     "plantsGrowOn": false,
     "canRedstoneConnect": false,
     "lightOpacity": 0,
-    "tickRate": 0,
+    "tickRate": 40,
     "tickRandomly": false,
     "isReplaceable": false,
     "canProvidePower": false,
@@ -84,8 +84,8 @@
       "value": ""
     },
     "ignitedByLava": false,
-    "flammability": 0,
-    "fireSpreadSpeed": 0,
+    "flammability": 10,
+    "fireSpreadSpeed": 2,
     "isLadder": false,
     "slipperiness": 0.6,
     "speedFactor": 1.0,
@@ -136,6 +136,9 @@
     "isFluidTank": false,
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
+    "onTickUpdate": {
+      "name": "CreepTumorLogic"
+    },
     "generateFeature": false,
     "restrictionBiomes": [],
     "blocksToReplace": [
